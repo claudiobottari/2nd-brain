@@ -1,0 +1,8 @@
+/raw/*
+/archive/*
+/staging/*
+/wiki/*
+.qodo
+.venv
+.obsidian
+/graph/quadstore.json
